@@ -17,12 +17,12 @@
     "Takuya Matsuyama <hi@craftz.dog>"
   ],
   "dependencies": {
+    "base64-js": "^1.5.1",
     "ieee754": "^1.2.1",
     "react-native-quick-base64": "^3.0.0"
   },
   "devDependencies": {
     "airtap": "^3.0.0",
-    "base64-js": "^1.5.1",
     "benchmark": "^2.1.4",
     "browserify": "^17.0.0",
     "concat-stream": "^2.0.0",
@@ -54,6 +54,9 @@
   ],
   "license": "MIT",
   "main": "index.js",
+  "react-native": {
+    "base64-js": "react-native-quick-base64"
+  },
   "types": "index.d.ts",
   "repository": {
     "type": "git",
